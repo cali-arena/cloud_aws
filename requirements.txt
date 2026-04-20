@@ -1,0 +1,9 @@
+boto3
+requests
+python-dotenv
+tenacity
+pandas
+notebook
+streamlit
+scikit-learn
+

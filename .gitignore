@@ -1,0 +1,41 @@
+# Secrets — never commit real credentials
+.env
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# Build / distribution
+dist/
+build/
+*.egg-info/
+
+# Local outputs and temp files
+tmp/
+outputs/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
